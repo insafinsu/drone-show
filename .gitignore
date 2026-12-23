@@ -1,0 +1,9 @@
+.vscode/
+node_modules/
+.env
+.env.*
+__pycache__/
+*.log
+Thumbs.db
+ai-smoke-test.html
+synthetic-portrait-smoke-test.png

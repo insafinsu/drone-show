@@ -1,0 +1,12 @@
+MediaPipe Tasks Vision runtime version: 1.5.0
+Runtime package: https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-1.5.0.tgz
+Runtime license: Apache-2.0 (see LICENSE and NOTICE in this directory).
+
+Face landmark model:
+https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task
+
+Person segmentation model:
+https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/float32/1/selfie_multiclass_256x256.tflite
+
+Both models are bundled from the official MediaPipe model storage. The segmentation
+model labels are background, hair, body-skin, face-skin, clothes, and others.
